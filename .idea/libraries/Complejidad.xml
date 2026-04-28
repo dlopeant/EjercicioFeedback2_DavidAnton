@@ -1,0 +1,9 @@
+<component name="libraryTable">
+  <library name="Complejidad">
+    <CLASSES>
+      <root url="jar://$PROJECT_DIR$/../Complejidad.jar!/" />
+    </CLASSES>
+    <JAVADOC />
+    <SOURCES />
+  </library>
+</component>
